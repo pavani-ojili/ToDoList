@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+  <aside>
+    <h1>✔ TaskBoard</h1>
+    <p>Plan your day. Finish it.</p>
+    <progress id="progress" value="0" max="1"></progress>
+    <p>Your progress</p>
+  </aside>
+
+  <main>
+    <div class="cards">
+      <div>Total<b id="total">0</b></div>
+      <div>Completed<b id="completed">0</b></div>
+      <div>Pending<b id="pending">0</b></div>
+    </div>
+
+    <form id="addForm">
+      <input id="taskInput" placeholder="What do you need to do?" required>
+      <button>+ Add task</button>
+    </form>
+
+    <div class="tools">
+      <input id="search" placeholder="Search tasks">
+      <select id="filter">
+        <option value="All">All</option>
+        <option value="Pending">Pending</option>
+        <option value="Completed">Completed</option>
+      </select>
+    </div>
+
+    <ul id="taskList"></ul>
+  </main>
+</div>
+<script src="script.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

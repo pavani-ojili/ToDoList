@@ -1,0 +1,144 @@
+/* 1. Common rule: padding stays inside the width */
+* {
+  box-sizing: border-box;
+}
+
+/* 2. Page with grid background */
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 40px 16px;
+  font-family: "Segoe UI", sans-serif;
+  color: #1e293b;
+  background-color:mintcream;
+  /* first gradient draws horizontal lines, second draws vertical lines */
+  background-image:
+    linear-gradient(#e2edf0 1px, transparent 1px),
+    linear-gradient(90deg, #e2e8f0 1px, transparent 1px);
+  background-size: 32px 32px; /* size of each square */
+}
+
+/* 3. Center the content */
+.app,
+main {
+  max-width: 760px;
+  margin: auto;
+}
+
+/* 4. Header */
+aside {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: 42px;
+  font-weight: normal;
+  color: #1e3a5f;
+  margin: 0;
+}
+
+progress {
+  width: 260px;
+  height: 12px;
+  accent-color: #1e3a5f;
+}
+
+/* 5. White box */
+main {
+  background: white;
+  padding: 32px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+
+/* 6. Total, Completed, Pending */
+.cards {
+  display: flex; /* places them side by side */
+  margin-bottom: 24px;
+  border: 1px solid #e2e8f0;
+}
+
+.cards div {
+  flex: 1; /* equal width */
+  text-align: center;
+  padding: 14px;
+}
+
+.cards b {
+  display: block; /* number goes on the next line */
+  font-size: 30px;
+  color: #1e3a5f;
+}
+
+/* 7. Input boxes */
+form,
+.tools {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+input,
+select {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+}
+
+#taskInput,
+#search {
+  flex: 1; /* take the remaining space */
+}
+
+/* 8. Buttons */
+button {
+  padding: 8px 14px;
+  border: 1px solid #1e3a5f;
+  border-radius: 4px;
+  background: white;
+  color: #1e3a5f;
+  cursor: pointer;
+}
+
+button:hover,
+form button {
+  background: #1e3a5f;
+  color: white;
+}
+
+/* 9. Task list */
+ul {
+  list-style: none; /* removes bullets */
+  padding: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 4px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+li span {
+  flex: 1;
+}
+
+/* 10. Delete button is the last one */
+li button:last-child {
+  border-color: #b91c1c;
+  color: #b91c1c;
+}
+
+li button:last-child:hover {
+  background: #b91c1c;
+  color: white;
+}
+
+/* 11. Completed task */
+.done span {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
